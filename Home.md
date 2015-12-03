@@ -1,1 +1,5 @@
-Welcome to the WebP.Universal wiki!
+Welcome to the WebP for the UWP wiki!
+
+[[Get Started|Getting-Started]]
+
+[[Documentation]]
