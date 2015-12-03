@@ -1,1 +1,1 @@
-TODO
+To get started displaying images, follow [this guide](https://github.com/zumicts/Universal.WebP/wiki/Displaying-images).
